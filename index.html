@@ -20,6 +20,7 @@ h1 { margin: 0; font-size: 34px; }
 .small { font-size: 15px; font-weight: 500; opacity: .85; margin: 0; max-width: 420px; }
 #apk, #home { display: none; }
 #apk { color: #dba843; }
+#all { min-width: 220px; box-sizing: border-box; padding: 11px 20px; border: 2px solid #dba843; border-radius: 16px; color: #f3ead7; font-size: 17px; text-decoration: none; }
 #bad { display: none; position: fixed; inset: 0; z-index: 9; background: #5b1f1c; color: #fff; font: 600 20px/1.4 system-ui, sans-serif; padding: 28px; box-sizing: border-box; overflow: auto; white-space: pre-wrap; user-select: text; -webkit-user-select: text; }
 #fb { display: none; position: fixed; inset: 0; z-index: 8; background: rgba(6, 20, 21, .88); align-items: center; justify-content: center; padding: 16px; box-sizing: border-box; font: 500 16px/1.4 system-ui, sans-serif; }
 #fbbox { background: #f3ead7; color: #1b2422; border-radius: 16px; padding: 16px; width: 100%; max-width: 420px; max-height: 100%; overflow: auto; display: flex; flex-direction: column; gap: 10px; text-align: center; }
@@ -39,6 +40,7 @@ h1 { margin: 0; font-size: 34px; }
 	<p class="small">İlk açılış yaklaşık 40 MB indirir, Wi-Fi önerilir.</p>
 	<button id="go" disabled>Yükleniyor</button>
 	<div id="note" role="status" class="small"></div>
+	<a id="all" href="oyunlar/">Tüm oyunlar</a>
 	<a id="apk" class="small" href="bizim-masa-beta.apk" download>Android uygulamasını indir</a>
 	<p id="home" class="small">Ana ekrana eklemek için: Paylaş, Ana Ekrana Ekle.</p>
 </div>
